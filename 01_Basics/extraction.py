@@ -10,3 +10,6 @@ while n > 0:
     digit = n % 10      # Extracts the last digit
     print(digit)        # Prints the extracted digit
     n = n // 10         # Removes the last digit
+
+#Time complexity O(logn)
+#Space Complexity O(1)
