@@ -7,3 +7,5 @@ while num>0:
     total = total + (ld**nod) #it is used to calculate the sum of the digits raised to the power of number of digits
     num //=10 #this is used to remove the last digit from the number
 print(total == n) #it will print true or false based on condition
+#time complexity O(logn)
+#space complexity O(1)
