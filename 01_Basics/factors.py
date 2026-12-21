@@ -10,3 +10,5 @@ for i in range(1,int(sqrt(number))+1):
             result.append(number//i)
 result.sort()
 print(result)
+#time complexity O(sqrt(n))+o(nlogn) for sorting
+#space O(k) where k is the number of factors
