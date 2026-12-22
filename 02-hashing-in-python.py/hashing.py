@@ -27,10 +27,11 @@ for num in n:
 
 # Find the frequency of each element in m
 for num in m:
-    if num < 0 or num > 10:
+    if num < 0 or num > 10: #this is for constraint specific probelm whenre 1<n[i]<10
         print(0)
     else:
         print(hash_list[num])
 
 # Time Complexity: O(n + m)
 # Space Complexity: O(1) - fixed-size hash list
+
