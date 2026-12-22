@@ -15,4 +15,4 @@ for num in m:
     print(hash_map.get(num, 0))
 
 # Time Complexity: O(n + m) on average
-# Space Complexity: O(k), where k is the number of unique elements in n
+# Space Complexity: O(k), where k is the number of unique elements in the list n
