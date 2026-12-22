@@ -15,3 +15,7 @@ n = len(nums)
 for i in range(0,n):
     hashmap[nums[i]] = hashmap.get(nums[i],0)+1 #this is used to get the value of the key if it exists otherwise it will return 0 and then we are adding 1 to it
 print(hashmap)
+
+#both of these methods are almost same and have same time and space complexity
+#time complexity O(n) where n is the length of the list
+#space complexity O(k) where k is the number of unique elements in the list
