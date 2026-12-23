@@ -9,3 +9,5 @@ for ch in x:
 for ch in y:
     index = ord(ch)
     print(hashList[index])
+#time complexity : O(n+m)
+#space complexity : O(1)
