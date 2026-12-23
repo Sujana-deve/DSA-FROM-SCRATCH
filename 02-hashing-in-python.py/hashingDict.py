@@ -1,7 +1,7 @@
 # Method 3: Optimized Approach Using Dictionary (Hashing)
 
-n = [5, 3, 2, 2, 1, 5, 5, 7, 5, 10]
-m = [10, 11, 1, 4, 5, 67, 2]
+n = [5, 3, 2, 2, 1, 5, 5, 7, 5,2,4,3, 10]
+m = [10, 11,2, 1, 4, 5, 67, 2]
 
 # Create an empty dictionary
 hash_map = {}
