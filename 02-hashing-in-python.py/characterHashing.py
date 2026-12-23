@@ -12,3 +12,6 @@ for ch in y:
     asciiValue = ord(ch)
     index = asciiValue - 97
     print(hashList[index])
+
+#time complexity : O(n+m)
+#space complexity : O(1)
