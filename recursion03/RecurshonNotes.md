@@ -82,7 +82,7 @@ The operation is performed while the recursive calls return.
 ```python
 def func(count):
 
-    if count == 4:
+    if count == 5:
         return
 
     count += 1
