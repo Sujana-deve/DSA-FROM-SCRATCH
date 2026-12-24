@@ -14,3 +14,6 @@ def func(i, n):
 # Function Call
 n = int(input("Enter n: "))
 func(1, n)
+
+#time complexity : O(n)
+#space complexity : O(n)
