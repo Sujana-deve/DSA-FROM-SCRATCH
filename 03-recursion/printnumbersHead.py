@@ -1,4 +1,5 @@
 #the following program is used to print numbers from 1 to n using the recursion techniques
+#this is an example of head recursion
 
 def func(i, n):
 
@@ -6,7 +7,7 @@ def func(i, n):
     if i > n:
         return
 
-     # Recursive Call
+     # Recursive Call : function is called before main job
     func(i + 1, n)
      
     print(i)

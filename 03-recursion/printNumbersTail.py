@@ -1,4 +1,5 @@
 #the following program is used to print numbers from 1 to n using the recursion techniques
+#this is an example of tail recursion
 def func(i, n):
 
     # Base Case
@@ -7,7 +8,7 @@ def func(i, n):
 
     print(i)
 
-    # Recursive Call
+    # Recursive Call : function is called after main job
     func(i + 1, n)
 
 
