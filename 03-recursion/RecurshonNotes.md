@@ -71,7 +71,58 @@ Here:
 
 ---
 
-## 3. Types of Recursion
+## 3. Types of Recursion Based on Parameters and Return Values
+
+Recursion can be implemented in different ways depending on how we pass information and get results back.
+
+### A. Recursion with Parameters
+
+**In recursion with parameters, we pass values as arguments during every recursive call to keep track of the problem's progress.**
+
+The function uses these parameters to perform operations as recursion continues.
+
+### Example: Print Numbers from 1 to 5
+
+```python
+def print_numbers(i, n):
+
+    if i > n:
+        return
+
+    print(i)
+
+    # Pass updated parameter
+    print_numbers(i + 1, n)
+
+
+print_numbers(1, 5)
+```
+
+**Output:**
+```text
+1
+2
+3
+4
+5
+```
+
+Here:
+- `i` represents the current number.
+- `n` represents the final number.
+- `i + 1` moves towards the base case.
+- When `i > n`, recursion stops.
+
+### Important Points
+
+- Parameters carry information from one recursive call to another.
+- Updated values are passed during each recursive call.
+- The base case prevents infinite recursion.
+- Parameters can be used to track counters, indexes, sums, and other values.
+
+---
+
+## 4. Types of Recursion
 
 ### A. Head Recursion
 
@@ -138,11 +189,11 @@ sujana sharma
 sujana sharma
 ```
 
-**Remember:** Tail recursion performs the operation while going deeper into the recursive calls.
+**Remember:** Tail recursion performs the operation before going deeper into the recursive calls.
 
 ---
 
-## 4. Head Recursion vs Tail Recursion
+## 5. Head Recursion vs Tail Recursion
 
 | Head Recursion | Tail Recursion |
 |---|---|
@@ -153,7 +204,7 @@ sujana sharma
 
 ---
 
-## 5. Time and Space Complexity
+## 6. Time and Space Complexity
 
 Let `N` represent the number of recursive steps.
 
@@ -179,8 +230,10 @@ Every recursive call is stored in the call stack until it finishes.
 - A function is a reusable block of code.
 - Recursion is a function calling itself.
 - Every recursive function needs a base case.
+- Recursion with parameters passes updated values between recursive calls.
 - Head recursion performs its operation after the recursive call.
 - Tail recursion performs its operation before the recursive call.
-- Both have O(N) time and O(N) auxiliary space in our examples.
+- Both head and tail recursion have O(N) time and O(N) auxiliary space in our examples.
+- Python does not perform tail call optimization.
 
 **Tip:** Always trace recursive calls on paper to understand when the function goes deeper and when it starts returning. This makes recursion much easier to understand!
