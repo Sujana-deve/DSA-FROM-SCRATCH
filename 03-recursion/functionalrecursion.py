@@ -6,7 +6,8 @@ def func(n):
 
     return n + func(n - 1)
 
-
 n = int(input("Enter n: "))
 result = func(n)
 print("Sum:", result)
+#TIME COMPLEXITY : O(N)
+#SPACE COMPLEXITY : O(N)
