@@ -11,3 +11,5 @@ def func(sum, i, n):
 
 n = int(input("Enter n: "))
 func(0, 1, n)
+#time complexity : O(N)
+#space complxity : O(N)
