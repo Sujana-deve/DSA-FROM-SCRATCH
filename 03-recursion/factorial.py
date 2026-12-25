@@ -6,3 +6,5 @@ def factorial(num):
 num = int(input("enter a number:"))
 res = factorial(num)
 print(res)
+#TIME COMPLEXITY : O(N)
+#SPACE COMPLEXITY : O(N)
