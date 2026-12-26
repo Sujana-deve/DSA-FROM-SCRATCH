@@ -17,4 +17,15 @@ else:
 #time complexity : O(n/2) = O(n)
 #space complexity : O(1)
 
-#now dame problem using recursion
+#now using the recusion method :
+def palindrome(s,l,r):
+    if l >= r:
+        return True
+    if s[l]!=s[r]:
+        return False
+    return palindrome(s,l+1,r-1)
+s = 'madam'
+if palindrome(s,0,len(s)-1):
+    print("the string is palindrome")
+else:
+    print("it is not palindrome")
