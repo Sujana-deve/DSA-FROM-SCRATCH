@@ -14,4 +14,7 @@ while l < r:
     r -= 1
 else:
     print("Palindrome")
-    
+#time complexity : O(n/2) = O(n)
+#space complexity : O(1)
+
+#now dame problem using recursion
