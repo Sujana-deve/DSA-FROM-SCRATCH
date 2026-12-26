@@ -20,3 +20,6 @@ nums = [1, 2, 3, 4, 6, 5, 8, 4]
 reverse_array(nums, 0, len(nums) - 1)
 
 print("Reversed array:", nums)
+
+#the time and space complexities of both methods is O(N)
+#Altho the recursion makes almost N/2 swaps but big O notation ignores it so the time and space complexity with and without slicing is same
