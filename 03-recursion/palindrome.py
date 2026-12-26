@@ -29,3 +29,6 @@ if palindrome(s,0,len(s)-1):
     print("the string is palindrome")
 else:
     print("it is not palindrome")
+
+#time complexity : O(n)
+#space complexity : O(n)
